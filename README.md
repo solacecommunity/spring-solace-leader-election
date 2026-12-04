@@ -9,6 +9,7 @@ Consult the table below to determine which version you need to use:
 
 | Spring Cloud | solace-spring-integration-leader | Spring Boot | sol-jcsmp |
 |--------------|----------------------------------|-------------|-----------|
+| 2026.0.0     | 2.2.0                            | 4.2.0       | 10.30.2   |
 | 2025.1.4     | 2.1.4                            | 4.1.2       | 10.30.2   |
 | 2025.1.3     | 2.1.3                            | 4.1.1       | 10.30.2   |
 | 2025.1.3     | 2.1.2                            | 4.1.1       | 10.30.2   |
@@ -38,7 +39,7 @@ In order to be able to use the leader election functionality, add the following 
 <dependency>
     <groupId>community.solace.spring.integration</groupId>
     <artifactId>solace-spring-integration-leader</artifactId>
-    <version>2.1.4</version>
+    <version>2.2.0</version>
 </dependency>
 ```
 
@@ -195,7 +196,7 @@ Just add this to your pom.xml file:
         <dependency>
             <groupId>community.solace.spring.integration</groupId>
             <artifactId>solace-spring-integration-leader</artifactId>
-            <version>2.1.4</version>
+            <version>2.2.0</version>
         </dependency>
 ```
 ## Config
