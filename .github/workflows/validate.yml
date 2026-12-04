@@ -1,0 +1,27 @@
+name: Validate maven builds
+on:
+  push:
+    branches:
+      - master
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - name: Set up JDK
+        uses: actions/setup-java@77dd5b2ce225ea11469928ac317850245a74ae78 # v6.2.0
+        with:
+          java-version: 17
+          distribution: temurin
+          cache: maven
+      - id: build-maven
+        name: Build with Maven
+        run: |
+          mvn \
+            --batch-mode \
+            --no-transfer-progress \
+            -Dgpg.skip=true \
+            verify
